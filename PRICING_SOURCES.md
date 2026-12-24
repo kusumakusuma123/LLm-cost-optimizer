@@ -45,3 +45,15 @@ Checked: 2026-12-24
 | Mistral Large 4 | 0.70 | 2.10 | 0.07 | 0.35 | 1.05 |
 | Mistral 5 Flash | 0.21 | 0.60 | 0.025 | 0.105 | 0.30 |
 | Mistral 5 Nano | 0.105 | 0.30 | 0.0125 | 0.0525 | 0.15 |
+## DeepSeek
+URL: https://api-docs.deepseek.com/quick_start/pricing/
+Checked: 2026-12-24
+
+| Model | Period | Input (cache miss) | Cache read | Output |
+|---|---|---|---|---|
+| deepseek-v4-pro | Peak | 1.32 | 0.044 | 3.96 |
+| deepseek-v4-pro | Off-peak | 0.66 | 0.022 | 1.98 |
+| deepseek-flash | Peak | 0.30 | 0.006 | 1.20 |
+| deepseek-flash | Off-peak | 0.15 | 0.003 | 0.60 |
+
+Note: the engine uses peak rates so savings are not overstated. DeepSeek lists two models, so there is no mid-tier model. No batch price is listed.
