@@ -64,7 +64,6 @@ Note: the engine uses peak rates so savings are not overstated. DeepSeek lists t
 ## Groq
 URL: https://console.groq.com/docs/models
 Checked: 2026-12-24
-
 | Model | Input | Output |
 |---|---|---|
 | qwen/qwen3.8-27b (preview) | 0.80 | 4.00 |
