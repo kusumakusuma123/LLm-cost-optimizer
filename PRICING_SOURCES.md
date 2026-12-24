@@ -25,3 +25,14 @@ Checked: 2026-12-24
 | gpt-6-luna | 0.10 | 0.50 | 0.125 | 0.01 | 0.05 | 0.25 |
 
 Note: these are rates for requests up to 272,000 input tokens. Longer requests cost more.
+## Google
+URL: https://ai.google.dev/gemini-api/docs/pricing
+Checked: 2026-12-24
+
+| Model | Input | Output | Cache read | Batch input | Batch output |
+|---|---|---|---|---|---|
+| gemini-4-carbon | 4 | 20 | 0.20 | 2 | 10 |
+| gemini-4-hydrogen | 1.50 | 7.50 | 0.075 | 0.75 | 3.75 |
+| gemini-3.5-flash-lite | 0.30 | 2.50 | 0.03 | 0.15 | 1.25 |
+
+Note: Gemini 4 cache writes cost 1.25x input from 2027-01-12. Flash-Lite cache storage costs $1 per 1M tokens per hour.
