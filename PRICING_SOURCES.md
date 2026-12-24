@@ -36,3 +36,12 @@ Checked: 2026-12-24
 | gemini-3.5-flash-lite | 0.30 | 2.50 | 0.03 | 0.15 | 1.25 |
 
 Note: Gemini 4 cache writes cost 1.25x input from 2027-01-12. Flash-Lite cache storage costs $1 per 1M tokens per hour.
+## Mistral
+URL: https://docs.mistral.ai/inference/pricing
+Checked: 2026-12-24
+
+| Model | Input | Output | Cache read | Batch input | Batch output |
+|---|---|---|---|---|---|
+| Mistral Large 4 | 0.70 | 2.10 | 0.07 | 0.35 | 1.05 |
+| Mistral 5 Flash | 0.21 | 0.60 | 0.025 | 0.105 | 0.30 |
+| Mistral 5 Nano | 0.105 | 0.30 | 0.0125 | 0.0525 | 0.15 |
