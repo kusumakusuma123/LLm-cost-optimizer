@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { optimise, type Line, type Quality, type Task } from "@/lib/engine";
 import { MODELS } from "@/lib/models";
+import Intake from "./intake";
 
 const KEY = "workload-v1";
 const NEW_LINE: Line = {
@@ -44,6 +45,8 @@ const field = "mt-1 w-full rounded border bg-background p-2";
 
 export default function Calculator() {
   const [lines, setLines] = useState<Line[]>(load);
+  // Set after AI intake: results stay hidden until the person has checked the values.
+  const [review, setReview] = useState<string[] | null>(null);
 
   useEffect(() => {
     try {
@@ -67,6 +70,15 @@ export default function Calculator() {
 
   return (
     <div className="space-y-6">
+      <Intake
+        onLines={(found) => {
+          setReview(found.map((l, i) => `Workload ${i + 1}: ${l.inferred.join(", ") || "nothing"}`));
+          setLines(found.map((l) => ({
+            modelId: l.modelId, requests: l.requests, inputTokens: l.inputTokens, outputTokens: l.outputTokens,
+            task: l.task, quality: l.quality, prefixShare: l.prefixShare, batchShare: l.batchShare,
+          })));
+        }}
+      />
       {lines.map((line, i) => (
         <fieldset key={i} className="grid gap-3 rounded-lg border p-4 sm:grid-cols-2">
           <legend className="px-1 font-semibold">Workload {i + 1}</legend>
@@ -108,7 +120,17 @@ export default function Calculator() {
         + Add workload
       </button>
 
-      <section aria-live="polite" className="space-y-4">
+      {review && (
+        <div role="status" className="rounded-lg border-2 p-3">
+          <p className="font-semibold">Check and edit the values above. These were guessed by AI:</p>
+          <ul>{review.map((text) => <li key={text}>{text}</li>)}</ul>
+          <button type="button" className="mt-2 rounded border px-4 py-2" onClick={() => setReview(null)}>
+            Looks right, calculate
+          </button>
+        </div>
+      )}
+
+      <section hidden={review !== null} aria-live="polite" className="space-y-4">
         <h2 className="text-2xl font-bold">Your results</h2>
         <dl className="grid gap-3 sm:grid-cols-3">
           {[["Monthly spend now", current], ["Optimised monthly", optimised], ["Annual savings", saving * 12]].map(([text, v]) => (
