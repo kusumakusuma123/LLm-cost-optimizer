@@ -9,7 +9,7 @@ I could not complete the three required conversations.
 
 ## What this means
 
-The product has not been checked with real users. The assumptions in GTM.md, UNIT_ECONOMICS.md and the cost engine not been validated with users.
+The product has not been checked with real users. The assumptions in GTM.md, UNIT_ECONOMICS.md and the cost engine have not been validated with users.
 
 ## What I would do next
 
