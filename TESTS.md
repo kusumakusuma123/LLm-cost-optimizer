@@ -18,3 +18,8 @@ Run all tests with `npm test`.
 - accepts a valid line
 - rejects an unknown model
 - rejects text that is not JSON
+
+## lib/share.test.ts (share link)
+
+- round-trips workload lines and drops extra fields
+- rejects invalid data

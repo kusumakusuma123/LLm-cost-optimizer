@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { optimise, type Line, type Quality, type Task } from "@/lib/engine";
 import { MODELS } from "@/lib/models";
 import Intake from "./intake";
+import ShareButton from "./share-button";
 
 const KEY = "workload-v1";
 const NEW_LINE: Line = {
@@ -140,6 +141,7 @@ export default function Calculator() {
             </div>
           ))}
         </dl>
+        <ShareButton lines={lines} />
 
         {saving < 50 && <p>Your setup is already efficient. There is little to save.</p>}
         {saving > 1000 && (
