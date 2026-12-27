@@ -30,4 +30,4 @@ JSON response mode plus schema validation, a fixed list of model ids so the mode
 
 ## What did not work
 
-TODO (write after testing with real inputs).
+TODO Input: "we run a support bot, about 100k chats a month, with a long system prompt." No model was named, but the reply chose claude-haiku-5-5. The review step lets the user correct this. The prompt has not been changed yet.
