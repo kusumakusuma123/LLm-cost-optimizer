@@ -30,13 +30,14 @@
 ## Day 5 — 2026-12-26
 **Hours worked:** 3
 **Shipped today:** AI intake with validation and review step, Gemini key on Vercel, README, architecture and tests docs.
-**Learned:** I learned to keep API keys in vercel environment variables, not in the code.
-**Stuck on:  I did not know to add the key or how to redeploy. I added it in vercel and redeployed with an empty commit. 
+**Learned:**I learned that writing the docs takes real time, so the log should be written every day.
+**Stuck on:**  I did not know to add the key or how to redeploy. I added it in vercel and redeployed with an empty commit. 
 **Tomorrow:** Finish the remaining docs.
 
 ## Day 6 — 2026-12-27
 **Hours worked:** 4
 **Shipped today:** Landing copy, model tiers, GTM, unit economics and metrics docs.
-**Learned:I learned that writing the docs takes real time, so the log should be written everyday.
+**Learned:**I learned that writing the docs takes real time, so the log should be written everyday.
 **Stuck on:**  saving a zip to the right folder folder was confusing.I fixed it by typing the full path.
 **Tomorrow:** Submit.
+
