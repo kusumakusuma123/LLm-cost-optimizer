@@ -14,6 +14,8 @@ Live: https://llm-cost-optimizer-sepia.vercel.app
 
 ![Screenshot 4](<docs/Screenshot (4).png>)
 
+Demo video:https://drive.google.com/file/d/1XTNYKbtSJVg4xIWTKL94dzJtEjO9zU60/view?usp=sharing
+
 ## Quick start
 
 ```bash
