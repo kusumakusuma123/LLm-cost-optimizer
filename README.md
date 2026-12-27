@@ -6,7 +6,13 @@ Live: https://llm-cost-optimizer-sepia.vercel.app
 
 ## Screenshots
 
-TODO: add 3 screenshots and the demo video link.
+![Screenshot 1](<docs/Screenshot (1).png>)
+
+![Screenshot 2](<docs/Screenshot (2).png>)
+
+![Screenshot 3](<docs/Screenshot (3).png>)
+
+![Screenshot 4](<docs/Screenshot (4).png>)
 
 ## Quick start
 
